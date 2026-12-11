@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>恶役资本家今天也要上路灯——但我收购的公司怎么全在帮我印钞？！</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script type="module" crossorigin src="./assets/index-BO9Goq4Z.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-C8fifwdZ.css">
+</head>
+<body class="min-h-screen lg:h-screen lg:overflow-hidden flex flex-col select-none">
+
+  <!-- TOP HUD BAR -->
+  <header class="sticky top-0 z-30 shrink-0 bg-[#0D1320]/95 backdrop-blur border-b border-gray-800 px-3 py-2">
+    <div class="w-full flex flex-wrap items-center justify-between gap-2">
+      <!-- Brand + Date -->
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-8 h-8 rounded-lg bg-[#FFD000] text-black font-black flex items-center justify-center text-sm shadow-lg shadow-yellow-500/20 shrink-0">
+          资
+        </div>
+        <div class="min-w-0">
+          <h1
+            class="text-xs sm:text-sm font-extrabold text-[#FFD000] truncate max-w-[260px] sm:max-w-[460px] xl:max-w-none"
+            title="恶役资本家今天也要上路灯——但我收购的公司怎么全在帮我印钞？！"
+          >
+            恶役资本家今天也要上路灯——但我收购的公司怎么全在帮我印钞？！
+          </h1>
+          <div class="flex items-center gap-2 text-[11px] text-gray-400">
+            <span id="dateDisplay" class="font-mono text-gray-200 font-semibold">2026年 01月</span>
+            <span>·</span>
+            <span id="phaseBadge" class="text-yellow-400 font-medium">大中华现金牛收割期</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Core KPI Metrics -->
+      <div class="flex items-center gap-2 sm:gap-3 flex-wrap">
+        <div class="bg-gray-900/90 border border-gray-800 rounded-lg px-2.5 py-1 flex items-center gap-1.5">
+          <span class="text-[11px] text-gray-400">现金流</span>
+          <span id="cashDisplay" class="font-mono text-xs sm:text-sm font-bold text-emerald-400">¥ 500 亿</span>
+          <span id="cashDelta" class="font-mono text-[10px] text-emerald-500">+0/月</span>
+        </div>
+        <div class="bg-gray-900/90 border border-gray-800 rounded-lg px-2.5 py-1 flex items-center gap-1.5">
+          <span class="text-[11px] text-gray-400">全球垄断</span>
+          <span id="monopolyDisplay" class="font-mono text-xs sm:text-sm font-bold text-[#FFD000]">14%</span>
+        </div>
+        <div class="bg-gray-900/90 border border-gray-800 rounded-lg px-2.5 py-1 flex items-center gap-1.5">
+          <span class="text-[11px] text-gray-400">公关护城河</span>
+          <span id="suppressionDisplay" class="font-mono text-xs sm:text-sm font-bold text-sky-400">55%</span>
+        </div>
+      </div>
+
+      <!-- Controls -->
+      <div class="flex items-center gap-1.5">
+        <div class="flex items-center bg-gray-900 border border-gray-800 rounded-lg p-0.5">
+          <button id="btnPause" type="button" class="px-2 py-1 text-xs rounded-md font-semibold text-gray-300 hover:bg-gray-800 transition" title="暂停">⏸</button>
+          <button id="btnSpeed1" type="button" class="px-2 py-1 text-xs rounded-md font-semibold bg-[#FFD000] text-black transition" title="1倍速">1x</button>
+          <button id="btnSpeed2" type="button" class="px-2 py-1 text-xs rounded-md font-semibold text-gray-300 hover:bg-gray-800 transition" title="2倍速">2x</button>
+        </div>
+        <button id="btnSound" type="button" class="p-1.5 rounded-lg bg-gray-900 border border-gray-800 text-gray-300 hover:text-white hover:border-gray-600 transition" title="开关音效">
+          <i data-lucide="volume-2" class="w-4 h-4"></i>
+        </button>
+        <button id="btnEndings" type="button" class="px-2.5 py-1.5 rounded-lg bg-red-950/70 border border-red-700/60 text-red-300 hover:bg-red-900/70 text-xs font-bold flex items-center gap-1 transition">
+          <span>🎯</span>
+          <span class="hidden sm:inline">结局与成就</span>
+        </button>
+        <button id="btnRestart" type="button" class="p-1.5 rounded-lg bg-gray-900 border border-gray-800 text-gray-300 hover:text-yellow-400 hover:border-gray-600 transition" title="重新开始">
+          <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN 3-COLUMN WORKSPACE (FULL VIEWPORT FILL, EXPANDED CENTER MAP) -->
+  <main id="appMain" class="flex-1 w-full lg:min-h-0 lg:overflow-hidden p-2 sm:p-2.5 grid grid-cols-1 lg:grid-cols-[280px_minmax(0,1fr)_315px] xl:grid-cols-[300px_minmax(0,1fr)_340px] gap-2.5">
+
+    <!-- LEFT COLUMN: EXTRACTION & SOCIAL ANGER UNIONS -->
+    <section class="lg:h-full lg:min-h-0 lg:overflow-y-auto flex flex-col gap-2.5 order-2 lg:order-1">
+      <!-- Extraction Sliders -->
+      <div class="glass-panel rounded-xl p-3.5">
+        <div class="flex items-center justify-between mb-2.5">
+          <h2 class="text-xs font-extrabold uppercase tracking-wider text-[#FFD000] flex items-center gap-1.5">
+            <i data-lucide="sliders" class="w-3.5 h-3.5"></i> 三端生态变现调优台
+          </h2>
+          <span class="text-[10px] text-gray-400">调节毛利与作死进度</span>
+        </div>
+
+        <div class="space-y-3">
+          <div>
+            <div class="flex justify-between text-xs mb-1">
+              <span class="text-gray-300 font-medium">消费端 · 千人千面溢价（会员分层）</span>
+              <span id="valConsumerTax" class="font-mono font-bold text-[#FFD000]">35%</span>
+            </div>
+            <input id="sliderConsumer" type="range" min="0" max="100" value="35" />
+          </div>
+          <div>
+            <div class="flex justify-between text-xs mb-1">
+              <span class="text-gray-300 font-medium">履约端 · 灵活用工降本（算法提效）</span>
+              <span id="valLaborTax" class="font-mono font-bold text-[#FFD000]">45%</span>
+            </div>
+            <input id="sliderLabor" type="range" min="0" max="100" value="45" />
+          </div>
+          <div>
+            <div class="flex justify-between text-xs mb-1">
+              <span class="text-gray-300 font-medium">供给端 · 商户生态赋能（独家绑定）</span>
+              <span id="valMerchantTax" class="font-mono font-bold text-[#FFD000]">40%</span>
+            </div>
+            <input id="sliderMerchant" type="range" min="0" max="100" value="40" />
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 Dynamic Social Anger Unions -->
+      <div class="glass-panel rounded-xl p-3.5">
+        <div class="flex items-center justify-between mb-2.5">
+          <h2 class="text-xs font-extrabold uppercase tracking-wider text-red-400 flex items-center gap-1.5">
+            <i data-lucide="flame" class="w-3.5 h-3.5"></i> 市场反噬与舆情炸药桶
+          </h2>
+          <span class="text-[10px] text-red-300/80">上路灯目标：四项齐破 90%</span>
+        </div>
+
+        <div class="space-y-2.5">
+          <div>
+            <div class="flex justify-between items-baseline text-xs mb-1">
+              <span id="labelAngerLabor" class="font-semibold text-gray-200 truncate">灵活就业运力池</span>
+              <span id="valAngerLabor" class="font-mono text-xs font-bold text-red-400">28%</span>
+            </div>
+            <div class="w-full h-2 bg-gray-800 rounded-full overflow-hidden">
+              <div id="barAngerLabor" class="h-full bg-gradient-to-r from-orange-500 to-red-600 transition-all duration-300" style="width:28%"></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between items-baseline text-xs mb-1">
+              <span id="labelAngerMerchant" class="font-semibold text-gray-200 truncate">餐饮生态合作商户</span>
+              <span id="valAngerMerchant" class="font-mono text-xs font-bold text-red-400">24%</span>
+            </div>
+            <div class="w-full h-2 bg-gray-800 rounded-full overflow-hidden">
+              <div id="barAngerMerchant" class="h-full bg-gradient-to-r from-amber-500 to-red-600 transition-all duration-300" style="width:24%"></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between items-baseline text-xs mb-1">
+              <span id="labelAngerConsumer" class="font-semibold text-gray-200 truncate">核心消费流量池</span>
+              <span id="valAngerConsumer" class="font-mono text-xs font-bold text-red-400">20%</span>
+            </div>
+            <div class="w-full h-2 bg-gray-800 rounded-full overflow-hidden">
+              <div id="barAngerConsumer" class="h-full bg-gradient-to-r from-yellow-500 to-red-600 transition-all duration-300" style="width:20%"></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between items-baseline text-xs mb-1">
+              <span id="labelAngerSociety" class="font-semibold text-gray-200 truncate">合规监管与舆论预警</span>
+              <span id="valAngerSociety" class="font-mono text-xs font-bold text-rose-400">12%</span>
+            </div>
+            <div class="w-full h-2 bg-gray-800 rounded-full overflow-hidden">
+              <div id="barAngerSociety" class="h-full bg-gradient-to-r from-pink-500 to-rose-600 transition-all duration-300" style="width:12%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sabotage / Anti-Suppression Controls -->
+      <div class="glass-panel rounded-xl p-3.5 flex-1 flex flex-col">
+        <div class="flex items-center justify-between mb-2">
+          <h2 class="text-xs font-extrabold uppercase tracking-wider text-sky-400 flex items-center gap-1.5">
+            <i data-lucide="shield-off" class="w-3.5 h-3.5"></i> 总裁办反向作死操作
+          </h2>
+        </div>
+        <p class="text-[11px] text-gray-400 mb-2.5 leading-relaxed">
+          手下公关和算法总在自作主张替你洗白。想体面达成<span class="text-red-400 font-bold">上路灯真结局</span>，必须亲手拆掉护城河！
+        </p>
+
+        <div class="space-y-2 mt-auto">
+          <button id="btnTogglePR" type="button" class="w-full text-left px-3 py-2 rounded-lg border border-gray-700 bg-gray-900/90 hover:border-yellow-500/70 transition flex items-center justify-between">
+            <div>
+              <div class="text-xs font-bold text-gray-100">品牌公关部：<span id="prStatusText" class="text-sky-400">运转中（自动洗白）</span></div>
+              <div class="text-[10px] text-gray-400">裁撤后护城河持续崩塌，放任负面舆情发酵</div>
+            </div>
+            <span id="prBadge" class="text-[10px] px-2 py-0.5 rounded bg-sky-900/70 text-sky-300 font-bold">开启</span>
+          </button>
+
+          <button id="btnArrogantSpeech" type="button" class="w-full text-left px-3 py-2 rounded-lg border border-red-800/60 bg-red-950/30 hover:bg-red-900/40 transition flex items-center justify-between disabled:opacity-40 disabled:cursor-not-allowed">
+            <div>
+              <div class="text-xs font-bold text-red-300">🎙️ 在峰会发表“爹味教做人”暴言</div>
+              <div class="text-[10px] text-gray-400">护城河 -18%，全市场反噬 +10%（冷却3月）</div>
+            </div>
+            <span id="speechCdText" class="text-[10px] font-mono font-bold text-red-400">就绪</span>
+          </button>
+
+          <button id="btnToggleAIControl" type="button" class="hidden w-full text-left px-3 py-2 rounded-lg border border-purple-700/60 bg-purple-950/30 hover:bg-purple-900/40 transition flex items-center justify-between">
+            <div>
+              <div class="text-xs font-bold text-purple-300">🤖 AI 舆情净化矩阵：<span id="aiControlText">运行中</span></div>
+              <div class="text-[10px] text-gray-400">拔掉电源，别再替本总裁删差评了！</div>
+            </div>
+            <span id="aiControlBadge" class="text-[10px] px-2 py-0.5 rounded bg-purple-900 text-purple-200 font-bold">开启</span>
+          </button>
+
+          <button id="btnRageDrama" type="button" class="hidden w-full text-left px-3 py-2 rounded-lg border border-amber-700/60 bg-amber-950/30 hover:bg-amber-900/40 transition flex items-center justify-between disabled:opacity-40 disabled:cursor-not-allowed">
+            <div>
+              <div class="text-xs font-bold text-amber-300">🎬 投拍《我一顿饭吃掉你们十年工资》短剧</div>
+              <div class="text-[10px] text-gray-400">烧 ¥30亿，护城河 -15%，全反噬 +14%</div>
+            </div>
+            <span id="dramaCdText" class="text-[10px] font-mono font-bold text-amber-400">就绪</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CENTER COLUMN: MAP + JS ANIMATIONS + REGION INSPECTOR -->
+    <section class="lg:h-full lg:min-h-0 flex flex-col gap-2.5 order-1 lg:order-2">
+      <!-- Map Container -->
+      <div id="mapCard" class="glass-panel rounded-xl relative overflow-hidden flex-1 flex flex-col min-h-[380px] lg:min-h-0">
+        <!-- Map Top Overlay Legend -->
+        <div class="absolute top-2.5 left-3 z-20 flex flex-wrap items-center gap-2 pointer-events-none">
+          <span id="mapScopeBadge" class="px-2.5 py-0.5 rounded-full bg-yellow-950/85 border border-yellow-600/70 text-[10px] font-extrabold text-[#FFD000]">
+            🇨🇳 大中华版图（未出海）
+          </span>
+          <span class="px-2 py-0.5 rounded-full bg-black/70 border border-gray-700 text-[10px] font-semibold text-gray-200 flex items-center gap-1">
+            <span class="w-2 h-2 rounded-full bg-[#FFD000]"></span> 生态版图黄
+          </span>
+          <span class="px-2 py-0.5 rounded-full bg-black/70 border border-gray-700 text-[10px] font-semibold text-gray-200 flex items-center gap-1">
+            <span class="w-2 h-2 rounded-full bg-red-500"></span> 舆情爆雷红
+          </span>
+          <span class="px-2 py-0.5 rounded-full bg-black/70 border border-gray-700 text-[10px] font-semibold text-gray-200 flex items-center gap-1">
+            <span class="w-2 h-2 rounded-full bg-cyan-400"></span> 并购科技光束
+          </span>
+        </div>
+
+        <!-- True Ending Progress Pill on Map -->
+        <div class="absolute top-2.5 right-3 z-20">
+          <div id="lampStatusPill" class="px-2.5 py-1 rounded-full bg-black/75 border border-red-800/70 text-[11px] font-bold text-red-300 flex items-center gap-1.5">
+            <span>🔥</span>
+            <span id="lampProgressText">路灯真结局：0/4 条件达成</span>
+          </div>
+        </div>
+
+        <!-- Danmaku Overlay for Short-Drama Golden Fingers -->
+        <div id="danmakuLayer" class="absolute inset-x-0 top-10 h-32 z-20 pointer-events-none overflow-hidden"></div>
+
+        <!-- Floating Map Event Alert Button (reserved for map bubbles) -->
+        <div id="mapAlertContainer" class="absolute inset-0 z-20 pointer-events-none"></div>
+
+        <!-- SVG Vector Map + Canvas Particle Overlay -->
+        <div id="mapStage" class="relative flex-1 w-full bg-[#070B14] min-h-[260px] lg:min-h-0">
+          <div id="mapLoading" class="absolute inset-0 flex items-center justify-center text-xs text-gray-400 z-10">
+            正在加载地理沙盘...
+          </div>
+          <svg id="worldSvg" class="w-full h-full block"></svg>
+          <canvas id="fxCanvas" class="absolute inset-0 w-full h-full pointer-events-none"></canvas>
+        </div>
+
+        <!-- Region Quick Selector + Action Bar -->
+        <div class="bg-[#0D1320]/95 border-t border-gray-800 p-3">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <div class="flex items-center gap-2">
+              <span id="selRegionName" class="text-sm font-extrabold text-[#FFD000]">大中华区（北京总部）</span>
+              <span id="selRegionStatus" class="text-[10px] px-2 py-0.5 rounded-full bg-yellow-500/20 text-yellow-300 font-bold">已进驻</span>
+            </div>
+            <div class="flex items-center gap-2 sm:gap-3 flex-wrap text-xs">
+              <span class="text-gray-400">区域垄断：<strong id="selRegionMonopoly" class="text-[#FFD000] font-mono">75%</strong></span>
+              <span class="text-gray-400">区域怒火：<strong id="selRegionAnger" class="text-red-400 font-mono">25%</strong></span>
+              <button id="btnRegionAction" type="button" class="px-3 py-1 rounded-lg bg-[#FFD000] hover:bg-yellow-300 text-black font-extrabold text-xs transition disabled:opacity-40 disabled:cursor-not-allowed">
+                砸钱加速垄断 (¥40亿)
+              </button>
+              <button id="btnOverseasExpand" type="button" class="px-3 py-1 rounded-lg bg-gradient-to-r from-cyan-400 to-sky-400 hover:from-cyan-300 hover:to-sky-300 text-slate-950 font-black text-xs transition gold-pulse disabled:opacity-40 disabled:cursor-not-allowed">
+                🌍 发起海外扩张 (¥100亿)
+              </button>
+            </div>
+          </div>
+          <!-- Region Pills -->
+          <div id="regionPills" class="flex flex-wrap gap-1.5"></div>
+        </div>
+      </div>
+
+      <!-- Live Satirical News Log -->
+      <div class="glass-panel rounded-xl p-2.5 shrink-0 h-[132px] flex flex-col">
+        <div class="flex items-center justify-between mb-1.5">
+          <span class="text-[11px] font-extrabold text-gray-300 flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span> 总裁办全球情报内参
+          </span>
+          <span id="newsHint" class="text-[10px] text-gray-500">出海前，海外动向仅作内参摘要</span>
+        </div>
+        <div id="newsLog" class="space-y-1 overflow-y-auto text-xs pr-1 flex-1"></div>
+      </div>
+    </section>
+
+    <!-- RIGHT COLUMN: GLOBAL M&A TECH TREE & COMPETITORS -->
+    <section class="lg:h-full lg:min-h-0 flex flex-col gap-2.5 order-3">
+      <div class="glass-panel rounded-xl p-3.5 flex-1 min-h-0 flex flex-col">
+        <!-- Tabs -->
+        <div class="grid grid-cols-2 gap-1.5 bg-gray-950/80 p-1 rounded-lg border border-gray-800 mb-2.5 shrink-0">
+          <button id="tabBtnMA" type="button" class="px-2 py-1.5 rounded-md text-[11px] font-extrabold bg-cyan-950/90 text-cyan-300 border border-cyan-700/70 transition flex items-center justify-center gap-1">
+            <span>💻 并购科技</span>
+            <span id="acquiredCount" class="font-mono text-[10px]">0/18</span>
+          </button>
+          <button id="tabBtnRivals" type="button" class="px-2 py-1.5 rounded-md text-[11px] font-extrabold text-gray-400 hover:text-gray-200 border border-transparent transition flex items-center justify-center gap-1">
+            <span>⚔️ 竞对商战</span>
+            <span id="activeRivalsCount" class="px-1.5 py-0.2 rounded-full bg-red-900/80 text-red-200 font-mono text-[10px]">4</span>
+          </button>
+        </div>
+
+        <!-- M&A Panel -->
+        <div id="panelMA" class="flex-1 flex flex-col min-h-0">
+          <p class="text-[11px] text-gray-400 mb-2.5 leading-snug shrink-0">
+            买下行业龙头直接解锁<span class="text-cyan-300 font-semibold">满级印钞科技</span>（跨国标的需出海后解锁，且会引来新赛道竞对与语核科技！）
+          </p>
+          <div id="maList" class="space-y-2 overflow-y-auto pr-1 flex-1 min-h-0"></div>
+        </div>
+
+        <!-- Competitors Panel -->
+        <div id="panelRivals" class="hidden flex-1 flex flex-col min-h-0">
+          <p class="text-[11px] text-gray-400 mb-2.5 leading-snug shrink-0">
+            活跃竞对会拖慢扩张速度。选<span class="text-yellow-300 font-semibold">补贴战</span>易洗白，选<span class="text-red-400 font-semibold">强制二选一</span>可边清场边拉满反噬！
+          </p>
+          <div id="rivalsList" class="space-y-2 overflow-y-auto pr-1 flex-1 min-h-0"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- INTRO MODAL (LIGHT NOVEL OPENING - TOP IMAGE, BOTTOM TEXT) -->
+  <div id="introModal" class="fixed inset-0 z-50 bg-black/85 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4">
+    <div class="bg-[#111827] border-2 border-[#FFD000]/70 rounded-2xl max-w-xl w-full max-h-[92vh] overflow-hidden flex flex-col shadow-2xl shadow-yellow-500/15">
+      <!-- Top Hero Illustration -->
+      <div class="relative w-full h-44 sm:h-56 shrink-0 overflow-hidden bg-[#070B14]">
+        <img
+          id="introBannerImg"
+          src="./assets/illustrations/event-business.jpg"
+          alt="恶役资本家商业版图主视觉"
+          class="w-full h-full object-cover object-center"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-[#111827] via-[#111827]/30 to-black/20"></div>
+        <div class="absolute top-3 left-4 inline-flex items-center px-2.5 py-1 rounded-full bg-black/75 border border-[#FFD000]/60 backdrop-blur-md text-[#FFD000] text-[11px] font-extrabold tracking-wider shadow-lg">
+          恶役总裁视角 · 资本荒诞模拟器
+        </div>
+      </div>
+
+      <!-- Bottom Narrative & CTA -->
+      <div class="p-5 sm:p-6 pt-2 overflow-y-auto">
+        <h2 class="text-lg sm:text-2xl font-black text-white leading-snug mb-3">
+          《恶役资本家今天也要上路灯——但我收购的公司怎么全在帮我印钞？！》
+        </h2>
+        <div class="space-y-2.5 text-xs sm:text-sm text-gray-300 leading-relaxed mb-5">
+          <p>
+            一觉醒来，你坐在顶层总裁办的真皮椅上，成了业务已覆盖大半个中国的超级平台掌门人。翻完财务总监递来的“三端降本增效”报表，你只觉得荒诞至极——与其当一辈子收租婆，你决定彻底放飞恶役剧本，<strong class="text-red-400">今天就要光明正大地把自己送上路灯</strong>！
+          </p>
+          <p>
+            开局你手握<span class="text-[#FFD000] font-bold">大中华 34 省分省版图</span>（海外动向暂列内参吃瓜）。但离谱的是，资本机器自己会滚雪球，你手下的高管、并购的巨头、甚至天降的<span class="text-amber-400 font-bold">“红果 AI 短剧金手指”</span>全在疯狂帮你洗白印钞！你越想在董事会里作死，财务报表的净利润就越是暴涨……
+          </p>
+          <div class="p-3 rounded-xl bg-red-950/50 border border-red-700/60 text-red-200 text-xs sm:text-sm">
+            <strong class="text-red-400">🎯 恶役总裁的终极剧本（最难真结局）：</strong>
+            先点亮国内、再主动发起<span class="text-cyan-300 font-bold">海外扩张</span>并疯狂收购各行业巨头，把全人类的衣食住行锁死在你的商业版图里；再拉满三端抽成、亲手裁撤公关护城河与 AI 控评，让<strong class="text-white">四大市场反噬同时炸锅</strong>，在巅峰市值时优雅登顶路灯！
+          </div>
+        </div>
+        <button id="btnStartGame" type="button" class="w-full py-3 rounded-xl bg-[#FFD000] hover:bg-yellow-300 text-black font-black text-sm sm:text-base shadow-lg shadow-yellow-500/25 transition transform active:scale-[0.99]">
+          签字就任董事长 · 开启今天的上路灯计划
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- EVENT DECISION MODAL (TOP IMAGE, BOTTOM TEXT) -->
+  <div id="eventModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4">
+    <div id="eventCardBox" class="bg-[#111827] border-2 border-yellow-500/70 rounded-2xl max-w-lg w-full max-h-[92vh] overflow-hidden flex flex-col shadow-2xl">
+      <!-- Top Event Illustration -->
+      <div class="relative w-full h-44 sm:h-52 shrink-0 overflow-hidden bg-[#070B14]">
+        <img
+          id="eventBannerImg"
+          src="./assets/illustrations/event-business.jpg"
+          alt="事件场景插画"
+          class="w-full h-full object-cover object-center"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-[#111827] via-[#111827]/25 to-black/30"></div>
+        <div class="absolute top-3 inset-x-3 flex items-center justify-between gap-2">
+          <span id="eventTag" class="px-2.5 py-0.5 rounded-full text-[11px] font-extrabold bg-black/75 backdrop-blur-md text-yellow-300 border border-yellow-500/40">随机事件</span>
+          <span id="eventRegionBadge" class="px-2.5 py-0.5 rounded-full text-[11px] text-gray-200 font-mono bg-black/70 backdrop-blur-md border border-gray-700/80">大中华区</span>
+        </div>
+      </div>
+
+      <!-- Bottom Event Details & Choices -->
+      <div class="p-5 pt-2.5 overflow-y-auto">
+        <h3 id="eventTitle" class="text-base sm:text-lg font-black text-white leading-snug mb-2">事件标题</h3>
+        <p id="eventDesc" class="text-xs sm:text-sm text-gray-300 leading-relaxed mb-4">事件描述</p>
+        <div id="eventChoices" class="space-y-2"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ENDINGS & HIDDEN ACHIEVEMENTS MODAL -->
+  <div id="endingsModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-[#111827] border border-gray-700 rounded-2xl max-w-2xl w-full max-h-[86vh] flex flex-col p-5 shadow-2xl">
+      <div class="flex items-center justify-between mb-3 shrink-0">
+        <h3 class="text-base font-black text-white flex items-center gap-2">🎯 三大结局条件 & 隐藏成就图鉴</h3>
+        <button id="btnCloseEndings" type="button" class="text-gray-400 hover:text-white text-lg font-bold px-2">✕</button>
+      </div>
+      <div class="space-y-4 overflow-y-auto pr-1 text-xs">
+        <div class="space-y-2.5">
+          <div class="p-3 rounded-xl bg-red-950/40 border border-red-700/70">
+            <div class="flex justify-between items-center mb-1.5">
+              <span class="font-black text-red-400 text-sm">🔥 结局三：路灯上的终章（真结局 / 最难）</span>
+              <span id="badgeEnd3" class="px-2 py-0.5 rounded bg-gray-800 text-gray-400 font-bold">未达成</span>
+            </div>
+            <ul id="end3Checklist" class="space-y-1 text-gray-300"></ul>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <div class="p-3 rounded-xl bg-gray-900 border border-gray-700">
+              <div class="flex justify-between items-center mb-1">
+                <span class="font-bold text-gray-200 text-xs">📉 结局二：帝国破产倒闭</span>
+                <span id="badgeEnd2" class="px-2 py-0.5 rounded bg-gray-800 text-gray-400 font-bold">未达成</span>
+              </div>
+              <p class="text-gray-400 text-[11px]">现金流归零（≤ ¥0 亿）。你失败了，但只是换下一个资本家接盘。</p>
+            </div>
+
+            <div class="p-3 rounded-xl bg-yellow-950/30 border border-yellow-700/60">
+              <div class="flex justify-between items-center mb-1">
+                <span class="font-bold text-[#FFD000] text-xs">👑 结局一：新时代全球地主</span>
+                <span id="badgeEnd1" class="px-2 py-0.5 rounded bg-gray-800 text-gray-400 font-bold">未达成</span>
+              </div>
+              <p class="text-gray-400 text-[11px]">全球垄断度达到 95% 以上且未被清算，活成你最痛恨的收租婆！</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hidden Achievements Grid -->
+        <div class="pt-2 border-t border-gray-800">
+          <div class="flex items-center justify-between mb-2.5">
+            <h4 class="text-sm font-black text-[#FFD000] flex items-center gap-1.5">🏅 隐藏成就图鉴</h4>
+            <span id="achCountBadge" class="text-[11px] font-mono font-bold text-yellow-300">0 / 35 已解锁</span>
+          </div>
+          <div id="achievementsGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-2"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ACHIEVEMENT TOAST STACK -->
+  <div id="achievementToastContainer" class="fixed bottom-4 right-4 z-[60] flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- GAME OVER / ENDING RESULT MODAL -->
+  <div id="gameOverModal" class="hidden fixed inset-0 z-50 bg-black/90 backdrop-blur-md flex items-center justify-center p-4">
+    <div id="gameOverBox" class="bg-[#111827] border-2 border-red-500 rounded-2xl max-w-lg w-full p-6 text-center shadow-2xl">
+      <div id="goIcon" class="text-5xl mb-3">🔥</div>
+      <div id="goBadge" class="inline-block px-3 py-0.5 rounded-full text-xs font-extrabold mb-2 bg-red-500/20 text-red-400">TRUE ENDING</div>
+      <h2 id="goTitle" class="text-2xl font-black text-white mb-3">路灯上的终章</h2>
+      <p id="goDesc" class="text-sm text-gray-300 leading-relaxed mb-5"></p>
+      <div id="goStats" class="grid grid-cols-3 gap-2 mb-5 text-xs bg-gray-900/90 p-3 rounded-xl border border-gray-800"></div>
+      <button id="btnPlayAgain" type="button" class="w-full py-3 rounded-xl bg-[#FFD000] hover:bg-yellow-300 text-black font-black text-sm transition">
+        重新开始 · 再次穿越
+      </button>
+    </div>
+  </div>
+
+</body>
+</html>
